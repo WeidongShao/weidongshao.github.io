@@ -1,6 +1,6 @@
-primary_name: "Wei-Dong Shao"
+primary_name: "Weidong Shao"
 secondary_name: "邵伟冬"
-navbar_name: "Wei-Dong Shao"
+navbar_name: "Weidong Shao"
 
 positions:
 - name: Postdoc researcher, Soochow University
@@ -24,13 +24,10 @@ researchgate: weidong-shao
 short_bio_text_justify: true
 short_bio: >-
   <p>
-    Hi, there! I am currently a Postdoc researcher at <a href="https://www.suda.edu.cn/" target="_blank"> Soochow University</a>.
-  My research interest includes: optical fiber communication, physical layer security, and novel signal processing.
+    I am a postdoctoral researcher at <a href="https://www.suda.edu.cn/" target="_blank">Soochow University</a>. I received my Ph.D. in Cyber Science and Technology from <a href="https://www.hust.edu.cn/" target="_blank">Huazhong University of Science and Technology</a> in 2023, under the supervision of <a href="http://faculty.hust.edu.cn/denglei2/zh_CN/index.htm" target="_blank">Lei Deng</a> and <a href="http://faculty.hust.edu.cn/cmf/zh_CN/index.htm" target="_blank">Meng-Fan Cheng</a>. From 2023 to 2024, I worked as a senior system engineer at <a href="https://www.ligent.com/" target="_blank">Ligent Technology</a>.
   </p>
   <p>
-    I received Ph.D at <a href="https://www.hust.edu.cn/" target="_blank"> Huazhong University of Science and Technology</a>, 2023,
-   supervised by <a href="http://faculty.hust.edu.cn/denglei2/zh_CN/index.htm" target="_blank"> Prof. Lei Deng</a> and <a href="http://faculty.hust.edu.cn/cmf/zh_CN/index.htm" target="_blank"> Prof. Meng-Fan Cheng</a>.
-  In 2018, I received B.S in Opto-electronic Information Science and Technology at Soochow University.
+    My research interests lie in <strong>optical communications</strong> and <strong>photonics-based information processing</strong>, particularly <strong>physical-layer security</strong> and <strong>optoelectronic computing</strong>. I am interested in exploring how photonics can enable secure communication and efficient information processing.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg

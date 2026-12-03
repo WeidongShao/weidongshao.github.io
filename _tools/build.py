@@ -51,7 +51,10 @@ def paper(p, featured=False):
             label = f"<u>{label}</u>"
         elif info.get("bold"):
             label = f"<strong>{label}</strong>"
-        authors.append(label + escape(author[len(name):]))
+        marks = author[len(name):]
+        if marks:
+            label += f"<sup>{escape(marks)}</sup>"
+        authors.append(label)
     links = " · ".join(a(k, v["url"] if isinstance(v, dict) else v) for k, v in (p.get("links") or {}).items())
     pic = thumb(p["cover"], (340, 220), "", True) if featured and p.get("cover") else ""
     detail = ""
@@ -90,7 +93,7 @@ home = f'''<header>{portrait}<div><h1>{escape(name)} <small lang="zh">{escape(pr
 <p>{positions}</p><div>{contact}</div><div>{links}</div></div></header>'''
 home += section("About Me", profile["short_bio"])
 selected = [p for p in papers if p.get("selected")]
-legend = '<p class="note">* Equal contribution · # Corresponding author</p>'
+legend = '<p class="note"><sup>*</sup> Equal contribution · <sup>#</sup> Corresponding author</p>'
 if display.get("show_selected_publications") and selected:
     home += section("Selected Publications", "".join(paper(p, True) for p in selected) + legend)
 home += a("All publications →", "publications.html")
