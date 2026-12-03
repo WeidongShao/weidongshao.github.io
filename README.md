@@ -1,1 +1,1 @@
-# Wei-Dong Shao · Academic homepage
+# Weidong Shao homepage
