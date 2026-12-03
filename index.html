@@ -1,30 +1,22 @@
----
-layout: default
-title : Homepage
-navbar_title: Home
----
-{% include widgets/profile_card.html %}
-
-{% include widgets/debug_repo_name.html %}
-
-{% include widgets/debug_url.html %}
-
-{% if site.data.display.homepage.show_experience %}
-    {% include widgets/experience_card.html %}
-{% endif %}
-
-{% if site.data.display.homepage.show_news %}
-    {% assign count_news = site.news | size %}
-    {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-    {% endif %}
-{% endif %}
-
-{% if site.data.display.homepage.show_selected_publications %}
-    {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-    {% 
-        include widgets/publication_card.html 
-        publications=pubs
-        title='<i class="fas fa-star"></i> Featured Publications'
-    %}
-{% endif %}
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wei-Dong Shao</title><link rel="stylesheet" href="assets/css/academic.css"></head>
+<body><main><header><img src="assets/images/thumbs/portrait-7646cb86.webp" width="280" height="280" alt="Wei-Dong Shao"><div><h1>Wei-Dong Shao <small lang="zh">邵伟冬</small></h1>
+<p>Postdoc researcher, Soochow University<br>Ph.D., Huazhong University of Science and Technology</p><div><a href="mailto:shaoweidong1995@outlook.com">shaoweidong1995@outlook.com</a></div><div><a href="https://scholar.google.com/citations?user=IGF8p_AAAAAJ">Google Scholar</a> · <a href="https://github.com/ShaoWeidong337">GitHub</a> · <a href="https://orcid.org/0000-0003-1093-9006">ORCID</a> · <a href="https://www.researchgate.net/profile/weidong-shao">ResearchGate</a></div></div></header><section><h2>About Me</h2><p>
+  Hi, there! I am currently a Postdoc researcher at <a href="https://www.suda.edu.cn/" target="_blank"> Soochow University</a>.
+My research interest includes: optical fiber communication, physical layer security, and novel signal processing. </p> <p>
+  I received Ph.D at <a href="https://www.hust.edu.cn/" target="_blank"> Huazhong University of Science and Technology</a>, 2023,
+ supervised by <a href="http://faculty.hust.edu.cn/denglei2/zh_CN/index.htm" target="_blank"> Prof. Lei Deng</a> and <a href="http://faculty.hust.edu.cn/cmf/zh_CN/index.htm" target="_blank"> Prof. Meng-Fan Cheng</a>.
+In 2018, I received B.S in Opto-electronic Information Science and Technology at Soochow University. </p></section><section><h2>Selected Publications</h2><article class="paper"><img src="assets/images/thumbs/cover-2023-JLT-7fa0f0e0.webp" width="340" height="143" alt="" loading="lazy"><div><h3>Machine Learning-Assisted Watermarking via Bias Control of Electro-optical Modulator</h3>
+<div><u>Weidong Shao</u>*, Danming Huang*, Hongyu Li, Lei Deng, Qi Yang, Xiaoxiao Dai, Deming Liu, Mengfan Cheng#</div><div><i>Journal of Lightwave Technology</i>, 2023 </div>
+</div></article><article class="paper"><img src="assets/images/thumbs/cover-2022-OL-5c957515.webp" width="340" height="158" alt="" loading="lazy"><div><h3>Stable secure key distribution scheme via orthogonal polarizations and a joint source-channel model</h3>
+<div><u>Weidong Shao</u>, Taihang Qiu, Lei Deng, Qi Yang, Xiaoxiao Dai, Deming Liu, Mengfan Cheng#</div><div><i>Optics Letters</i>, 2022 </div>
+</div></article><article class="paper"><div><h3>Neural-network-enabled Optical Steganography Based on Bias Tuning of Electro-optical Modulator</h3>
+<div><u>Weidong Shao</u>, Mengfan Cheng, Lei Deng, Qi Yang, Xiaoxiao Dai, Deming Liu</div><div><i>2022 IEEE 14th International Conference on Advanced Infocomm Technology (ICAIT)</i>, 2022  <span class="badge badge-pill badge-publication badge-success">Oral</span></div>
+</div></article><article class="paper"><img src="assets/images/thumbs/cover-2021-OL-26821084.webp" width="340" height="183" alt="" loading="lazy"><div><h3>High-speed secure key distribution using local polarization modulation driven by optical chaos in reciprocal fiber channel</h3>
+<div><u>Weidong Shao</u>, Mengfan Cheng#, Lei Deng, Qi Yang, Xiaoxiao Dai, Deming Liu</div><div><i>Optics Letters</i>, 2021  <span class="badge badge-pill badge-publication badge-success">"Editors Pick"</span></div>
+<a href="https://www.osapublishing.org/ol/abstract.cfm?uri=ol-46-23-5910">Paper</a></div></article><article class="paper"><div><h3>High-speed Secure Key Distribution with Polarization Modulation Boosted by Broadband Optical Chaos</h3>
+<div><u>Weidong Shao</u>, Mengfan Cheng, Hanwen Luo, Lei Deng, Qi Yang, Deming Liu</div><div><i>Asia Communications and Photonics Conference 2021 (2021), paper M4I.6</i>, 2021  <span class="badge badge-pill badge-publication badge-success"> Oral</span></div>
+<a href="https://www.osapublishing.org/abstract.cfm?uri=ACPC-2021-M4I.6">Paper</a></div></article><article class="paper"><div><h3>Chaos synchronization based on hybrid entropy sources and applications to secure communication</h3>
+<div><u>Weidong Shao</u>*, Yudi Fu*, Mengfan Cheng#, Lei Deng, Deming Liu</div><div><i>IEEE Photonics Technology Letters</i>, 2021 </div>
+<a href="https://ieeexplore.ieee.org/document/9468689">Paper</a></div></article><p class="note">* Equal contribution · # Corresponding author</p></section><a href="publications.html">All publications →</a><section><h2>Experience</h2><ul><li>Postdoc researcher, School of Elec. and Info. Eng., Soochow University <span>(Oct. 2024 - present)</span></li><li>Senior System Engineer, Ligent Technology (former Hisense Broadband Multimedia Technology) <span>(Aug. 2023 - Sep. 2024)</span></li></ul></section><section><h2>Education</h2><ul><li>Ph.D. in Cyber Science and Technology, Huazhong University of Science and Technology <span>(Sep. 2018 - Jun. 2023)</span></li><li>B.S. in Opto-electronic Info. Sci. and Tech., Soochow University <span>(Sep. 2014 - Jun. 2018)</span></li></ul></section></main></body></html>

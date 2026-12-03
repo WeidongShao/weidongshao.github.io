@@ -1,6 +1,6 @@
-primary_name: "Weidong (Ryan) Shao"
+primary_name: "Wei-Dong Shao"
 secondary_name: "邵伟冬"
-navbar_name: "Weidong Shao"
+navbar_name: "Wei-Dong Shao"
 
 positions:
 - name: Postdoc researcher, Soochow University
@@ -24,40 +24,40 @@ researchgate: weidong-shao
 short_bio_text_justify: true
 short_bio: >-
   <p>
-    Hi, there! I am currently a Postdoc researcher at <a href="www.suda.edu.cn" target="_blank"> Soochow University</a>. 
-  My research interest includes: optical fiber communication, physical layer security, and novel signal processing. 
+    Hi, there! I am currently a Postdoc researcher at <a href="https://www.suda.edu.cn/" target="_blank"> Soochow University</a>.
+  My research interest includes: optical fiber communication, physical layer security, and novel signal processing.
   </p>
   <p>
-    I received Ph.D at <a href="http://www.hustngia.com/" target="_blank"> NGIA</a> at <a href="https://www.hust.edu.cn/" target="_blank"> Huazhong University of Science and Technology</a>, 2023,
-   supervised by <a href="http://faculty.hust.edu.cn/denglei2/zh_CN/index.htm" target="_blank"> Prof. Lei Deng</a> and <a href="http://faculty.hust.edu.cn/cmf/zh_CN/index.htm" target="_blank"> Prof. Mengfan Cheng</a>.
+    I received Ph.D at <a href="https://www.hust.edu.cn/" target="_blank"> Huazhong University of Science and Technology</a>, 2023,
+   supervised by <a href="http://faculty.hust.edu.cn/denglei2/zh_CN/index.htm" target="_blank"> Prof. Lei Deng</a> and <a href="http://faculty.hust.edu.cn/cmf/zh_CN/index.htm" target="_blank"> Prof. Meng-Fan Cheng</a>.
   In 2018, I received B.S in Opto-electronic Information Science and Technology at Soochow University.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
 portrait_caption: >-
-#  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+#  Photo caption.
 
 education:
 - name: Huazhong University of Science and Technology
   logo: /assets/images/badges/HUSTlogo.png
-  position: >- 
+  position: >-
     Ph.D. in Cyber Science and Technology
   date: Sep. 2018 - Jun. 2023
 - name: Soochow University
   logo: /assets/images/badges/SUDAlogo.png
-  position: >- 
+  position: >-
    B.S. in Opto-electronic Info. Sci. and Tech.
   date: Sep. 2014 - Jun. 2018
 
-#experience:
-#- name: School of Elec. and Info. Eng., Soochow University
-#  logo: /assets/images/badges/SUDAlogo.png
-#  position: Postdoc researcher
-#  date: Oct. 2024 - Present
-#- name: Hisense Broadband Multimedia Technology Inc. (HBMT)
-#  logo: /assets/images/badges/Hisense-Broadband.png
-#  position: Advanced System Engineer
-#  date: Aug. 2023 - Sep. 2024
+experience:
+- name: School of Elec. and Info. Eng., Soochow University
+  logo: /assets/images/badges/SUDAlogo.png
+  position: Postdoc researcher
+  date: Oct. 2024 - present
+- name: Ligent Technology (former Hisense Broadband Multimedia Technology)
+  logo: /assets/images/badges/ligent_logo.png
+  position: Senior System Engineer
+  date: Aug. 2023 - Sep. 2024
 
 
 #awards:
